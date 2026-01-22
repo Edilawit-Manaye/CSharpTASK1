@@ -1,0 +1,14 @@
+C:\Users\hp\Desktop\TodoApp\bin\Debug\net8.0\TodoApp.exe
+C:\Users\hp\Desktop\TodoApp\bin\Debug\net8.0\TodoApp.deps.json
+C:\Users\hp\Desktop\TodoApp\bin\Debug\net8.0\TodoApp.runtimeconfig.json
+C:\Users\hp\Desktop\TodoApp\bin\Debug\net8.0\TodoApp.dll
+C:\Users\hp\Desktop\TodoApp\bin\Debug\net8.0\TodoApp.pdb
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\TodoApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\TodoApp.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\TodoApp.AssemblyInfo.cs
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\TodoApp.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\TodoApp.dll
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\refint\TodoApp.dll
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\TodoApp.pdb
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\TodoApp.genruntimeconfig.cache
+C:\Users\hp\Desktop\TodoApp\obj\Debug\net8.0\ref\TodoApp.dll
